@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T09:00:28.507949+08:00",
-  "total_titles_processed": 446,
+  "generated_at": "2026-11-29T16:19:51.087705+08:00",
+  "total_titles_processed": 673,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 43,
+      "match_count": 55,
       "titles": [
         {
           "title": "不接受！日本长崎市篡改“南京大屠杀”",
@@ -13,11 +13,12 @@
           "source": "凤凰网",
           "ranks": [
             1,
-            2
+            2,
+            5
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[03时24分 ~ 09时00分]"
+          "appearance_count": 4,
+          "time_info": "[03时24分 ~ 16时19分]"
         },
         {
           "title": "伊朗海军司令：伊军事行动最终目标是将美国逐出西亚",
@@ -44,16 +45,28 @@
           "time_info": "[03时24分 ~ 09时00分]"
         },
         {
+          "title": "日本前首相为日本侵略历史道歉",
+          "url": "https://www.toutiao.com/trending/7713061497224855606/",
+          "source": "今日头条",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
+        },
+        {
           "title": "美国消费者“黑色星期五”线上消费达到创纪录的131亿美元",
           "url": "https://wallstreetcn.com/livenews/3207377",
           "source": "华尔街见闻-快讯",
           "ranks": [
             3,
-            4
+            4,
+            19
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时24分 ~ 09时00分]"
+          "appearance_count": 3,
+          "time_info": "[03时24分 ~ 16时19分]"
         },
         {
           "title": "日本多家食品企业拟涨价 最高涨20%",
@@ -61,22 +74,12 @@
           "source": "华尔街见闻-快讯",
           "ranks": [
             4,
-            5
+            5,
+            20
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时24分 ~ 09时00分]"
-        },
-        {
-          "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
-          "url": "https://wallstreetcn.com/livenews/3207385",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "09时00分"
+          "appearance_count": 3,
+          "time_info": "[03时24分 ~ 16时19分]"
         },
         {
           "title": "美国总统特朗普：福克斯新闻从不使用“超级智能”（SI）。他们费尽心思去使用“人工智能”（AI），但这没关系，因为超级智能终将胜过人工智能！",
@@ -96,7 +99,7 @@
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时00分"
         },
@@ -118,7 +121,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时00分"
         },
@@ -133,6 +136,28 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[03时24分 ~ 09时00分]"
+        },
+        {
+          "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
+          "url": "https://wallstreetcn.com/articles/3786912",
+          "source": "华尔街见闻",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
+        },
+        {
+          "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34586699",
+          "source": "澎湃新闻",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
         },
         {
           "title": "市场消息：在当地发生5.0级地震后，美国加利福尼亚州洛杉矶的雪佛龙炼油厂进行燃烧排放。",
@@ -156,6 +181,30 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[03时24分 ~ 09时00分]"
+        },
+        {
+          "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
+          "url": "https://wallstreetcn.com/livenews/3207385",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1,
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时00分 ~ 16时19分]"
+        },
+        {
+          "title": "美国关税大棒又挥向中国",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370240&amp;topic_name=%E7%BE%8E%E5%9B%BD%E5%85%B3%E7%A8%8E%E5%A4%A7%E6%A3%92%E5%8F%88%E6%8C%A5%E5%90%91%E4%B8%AD%E5%9B%BD",
+          "source": "贴吧",
+          "ranks": [
+            20,
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时24分 ~ 16时19分]"
         },
         {
           "title": "拉脱维亚计划通过“去俄罗斯化宣言”，俄外交部谴责",
@@ -193,15 +242,29 @@
           "time_info": "[03时24分 ~ 09时00分]"
         },
         {
-          "title": "美国关税大棒又挥向中国",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370240&amp;topic_name=%E7%BE%8E%E5%9B%BD%E5%85%B3%E7%A8%8E%E5%A4%A7%E6%A3%92%E5%8F%88%E6%8C%A5%E5%90%91%E4%B8%AD%E5%9B%BD",
-          "source": "贴吧",
+          "title": "联合富达银行被关闭，成美国两年来最大规模银行倒闭事件",
+          "url": "https://wallstreetcn.com/livenews/3207368",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            20
+            10,
+            11,
+            26
           ],
           "is_new": false,
           "appearance_count": 3,
-          "time_info": "[03时24分 ~ 09时00分]"
+          "time_info": "[03时24分 ~ 16时19分]"
+        },
+        {
+          "title": "国台办回应台湾“九合一”选举结果",
+          "url": "https://www.toutiao.com/trending/7713383687383334963/",
+          "source": "今日头条",
+          "ranks": [
+            11,
+            25
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时59分 ~ 16时19分]"
         },
         {
           "title": "超级厄尔尼诺发威暴雪袭击日本",
@@ -224,29 +287,6 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[03时24分 ~ 09时00分]"
-        },
-        {
-          "title": "联合富达银行被关闭，成美国两年来最大规模银行倒闭事件",
-          "url": "https://wallstreetcn.com/livenews/3207368",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            10,
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时24分 ~ 09时00分]"
-        },
-        {
-          "title": "国台办回应台湾“九合一”选举结果",
-          "url": "https://www.toutiao.com/trending/7713383687383334963/",
-          "source": "今日头条",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时59分 ~ 09时00分]"
         },
         {
           "title": "国台办回应台湾“九合一”选举结果",
@@ -327,6 +367,17 @@
           "time_info": "03时24分"
         },
         {
+          "title": "一天挖走42名电工，美国AI数据中心正引发“抢人大战”",
+          "url": "https://original.ifeng.com/c/8yRBmnuU6LC",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
+        },
+        {
           "title": "乌克兰总统泽连斯基：通过乌克兰从自身领土撤军来结束战争，将是一个重大错误——这对美国而言亦是如此。",
           "url": "https://flash.jin10.com/detail/20261129022048448800",
           "source": "金十数据",
@@ -336,6 +387,28 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "03时24分"
+        },
+        {
+          "title": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行",
+          "url": "https://www.cls.cn/detail/2547331",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
+        },
+        {
+          "title": "美国因忌惮伊朗在非洲之角设立基地",
+          "url": "https://flash.jin10.com/detail/20261129152800133800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
         },
         {
           "title": "乌克兰总统泽连斯基：我们已准备好在当前接触线沿线实现停火，并迈向谈判。我们拒绝在法律上承认俄罗斯对被占领的乌克兰领土的主权。我曾建议特朗普告知莫斯科，如果俄方拒绝结束战争，华盛顿将向我们提供一批武器。",
@@ -355,9 +428,20 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时00分"
+        },
+        {
+          "title": "俄罗斯最新民调显示对特朗普好感提升",
+          "url": "https://flash.jin10.com/detail/20261129150459594800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
         },
         {
           "title": "乌克兰总统泽连斯基：要实现停火，我们需要安全保障、欧盟成员资格以及重建俄罗斯所摧毁的设施。",
@@ -377,9 +461,31 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时00分"
+        },
+        {
+          "title": "知情人士称，日本拟将2027财年起五年防卫总开支定在略低于60万亿日元（3760亿美元），但仍存在变数。特朗普政府已私下告知日方，低于60万亿日元不够。",
+          "url": "https://flash.jin10.com/detail/20261129145858430800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
+        },
+        {
+          "title": "日本拟调整「老人」定义，将老年人年龄标准从 65 岁调整为 70 岁或 75 岁，背后出于哪些考量？将带来啥影响？",
+          "url": "https://www.zhihu.com/question/2110272615877010981",
+          "source": "知乎",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
         },
         {
           "title": "美国联合忠诚银行被关闭，为两年多来美最大银行倒闭案",
@@ -399,9 +505,20 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时00分"
+        },
+        {
+          "title": "黎巴嫩外长：美国已通知黎巴嫩不会延长对联合国驻黎巴嫩临时部队的授权，并准备以其他形式进行讨论。黎巴嫩不希望南部出现安全真空，坚决支持第1701号决议的全部内容。黎巴嫩拒绝可能被用作针对本国借口的多国部队。",
+          "url": "https://flash.jin10.com/detail/20261129143315104800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
         },
         {
           "title": "欧盟委员会主席冯德莱恩：关键在于，乌克兰只需在俄罗斯为冲突造成的损失进行赔偿后，才需要向我们偿还款项。这样，乌克兰就能以尽可能最有利的筹码参与和平谈判。",
@@ -432,7 +549,7 @@
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时00分"
         },
@@ -454,7 +571,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时00分"
         },
@@ -479,6 +596,28 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "03时24分"
+        },
+        {
+          "title": "AI冲击律师收费模式，美国多家律所推迟引入私募资本",
+          "url": "https://flash.jin10.com/detail/20261129133451685800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
+        },
+        {
+          "title": "鸠山由纪夫为日本侵略历史道歉",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%B8%A0%E5%B1%B1%E7%94%B1%E7%BA%AA%E5%A4%AB%E4%B8%BA%E6%97%A5%E6%9C%AC%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2%E9%81%93%E6%AD%89%23&t=31&band_rank=28&Refer=top",
+          "source": "微博",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时19分"
         },
         {
           "title": "俄罗斯堪察加半岛发生6.8级地震",
