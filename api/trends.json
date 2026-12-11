@@ -1,524 +1,215 @@
 {
-  "generated_at": "2026-12-10T19:02:28.634295+08:00",
-  "total_titles_processed": 587,
+  "generated_at": "2026-12-11T12:17:35.633973+08:00",
+  "total_titles_processed": 312,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 44,
+      "match_count": 17,
       "titles": [
         {
-          "title": "61岁中国籍女性在日本横滨遇袭",
-          "url": "https://www.douyin.com/hot/2792409",
-          "source": "抖音",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "美国12月利率决议",
-          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD12%E6%9C%88%E5%88%A9%E7%8E%87%E5%86%B3%E8%AE%AE&t=31&band_rank=2&Refer=top",
-          "source": "微博",
+          "title": "美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高",
+          "url": "https://wallstreetcn.com/articles/3787821",
+          "source": "华尔街见闻",
           "ranks": [
             2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "中东这只人形机器人ETF新品，优必选、小鹏均进前十，中国上市公司权重27%仅次于美国",
-          "url": "https://www.cls.cn/detail/2557610",
-          "source": "财联社热门",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "美国知名歌手“银行姐”发文污蔑梁杰财",
-          "url": "https://news.ifeng.com/c/8yiSmqOm2VG",
-          "source": "凤凰网",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "为什么普通的中国厨师在美国纽约遭殴打致死，会引发纽约市长、美国总统和首富伊隆•马斯克的关注？",
-          "url": "https://www.zhihu.com/question/2113327399152764553",
-          "source": "知乎",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
           "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "俄罗斯总统普京：（关于乌克兰无人机袭击炼油厂及燃料供应形势）存在小幅燃料短缺，但不会构成严重问题。",
-          "url": "https://flash.jin10.com/detail/20261210184723203800",
-          "source": "金十数据",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "美国会提出法案要求平台登记下载中国AI工具的人员，外交部回应",
-          "url": "https://www.cls.cn/detail/2558549",
-          "source": "财联社热门",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "俄罗斯总统普京：俄罗斯北极地区的煤矿应改造为地下数据中心。",
-          "url": "https://flash.jin10.com/detail/20261210184719231800",
-          "source": "金十数据",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "俄罗斯总统普京：我们不得不进口燃料，我们将继续这样做。",
-          "url": "https://flash.jin10.com/detail/20261210184701964800",
-          "source": "金十数据",
-          "ranks": [
-            3
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "日本警方透露：殴打61岁中国女性嫌犯为日本籍",
-          "url": "https://original.ifeng.com/c/8yk7h0251QA",
-          "source": "凤凰网",
-          "ranks": [
-            4
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "俄罗斯总统普京：俄罗斯将加强对能源设施的防护。",
-          "url": "https://flash.jin10.com/detail/20261210184655414800",
-          "source": "金十数据",
-          "ranks": [
-            4
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "美国顶流主播「甲亢哥」吃西湖醋鱼吃到后空翻，称这是完美的菜，这道菜符合多数外国食客的口味吗？",
-          "url": "https://www.zhihu.com/question/2113713744870166806",
-          "source": "知乎",
-          "ranks": [
-            5
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "中国女子日本遇袭被打进ICU",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374040&amp;topic_name=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E6%97%A5%E6%9C%AC%E9%81%87%E8%A2%AD%E8%A2%AB%E6%89%93%E8%BF%9BICU",
-          "source": "贴吧",
-          "ranks": [
-            4,
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[06时58分 ~ 19时02分]"
-        },
-        {
-          "title": "美国会借法案夹带涉华内容，外交部：坚决反对",
-          "url": "https://news.ifeng.com/c/8yiTYxeeJSE",
-          "source": "凤凰网",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "国台办：民进党当局阻挠两岸交流只会错失大陆庞大客源红利",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34659051",
-          "source": "澎湃新闻",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "中国女性在日本横滨遭殴打重伤，目击者发声",
-          "url": "https://original.ifeng.com/c/8yiYv83K5I6",
-          "source": "凤凰网",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "自制枪支问题引担忧，两名日本男子在牙科诊所被打死",
-          "url": "https://news.ifeng.com/c/8yiXvTWPMW7",
-          "source": "凤凰网",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "中俄蒙罕见公开表态 日本心虚了",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E4%BF%84%E8%92%99%E7%BD%95%E8%A7%81%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81+%E6%97%A5%E6%9C%AC%E5%BF%83%E8%99%9A%E4%BA%86",
-          "source": "百度热搜",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "华人厨师梁杰财的去世能推动美国社会正视长久以来在美华裔的生存境遇问题吗？",
-          "url": "https://www.zhihu.com/question/2113686834001863335",
-          "source": "知乎",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "俄罗斯会对乌克兰正式宣战吗",
-          "url": "https://www.toutiao.com/trending/7717278253815172649/",
-          "source": "今日头条",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "林诗栋被日本选手打无奈了",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E8%AF%97%E6%A0%8B%E8%A2%AB%E6%97%A5%E6%9C%AC%E9%80%89%E6%89%8B%E6%89%93%E6%97%A0%E5%A5%88%E4%BA%86%23&t=31&band_rank=26&Refer=top",
-          "source": "微博",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "美国一家三口饿死在百万豪宅",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373398&amp;topic_name=%E7%BE%8E%E5%9B%BD%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E9%A5%BF%E6%AD%BB%E5%9C%A8%E7%99%BE%E4%B8%87%E8%B1%AA%E5%AE%85",
-          "source": "贴吧",
-          "ranks": [
-            28
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时58分 ~ 06时59分]"
-        },
-        {
-          "title": "美国众议院通过禁止进口中国汽车的法案，外交部回应",
-          "url": "https://news.ifeng.com/c/8yk7h0251SR",
-          "source": "凤凰网",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "美国众议院全体起立，为梁杰财默哀，多名亚裔手持梁杰财黑白照片，为什么说「梁杰财全国行动日」很有必要？",
-          "url": "https://www.zhihu.com/question/2114030240708220268",
-          "source": "知乎",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "俄罗斯总统普京：我会支持俄罗斯央行行长纳比乌琳娜连任。",
-          "url": "https://flash.jin10.com/detail/20261210183647167800",
-          "source": "金十数据",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
+          "time_info": "12时17分"
         },
         {
           "title": "美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益",
           "url": "https://m.thepaper.cn/newsDetail_forward_34668282",
           "source": "澎湃新闻",
           "ranks": [
-            7
+            4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时02分"
+          "time_info": "12时17分"
         },
         {
-          "title": "普京年度记者会将举行，美国记者不出席，担心俄采取对等制裁",
-          "url": "https://original.ifeng.com/c/8yjr0MWoBRf",
+          "title": "美国得州电网审查导致一项120亿美元制造业项目面临延期",
+          "url": "https://flash.jin10.com/detail/20261211115913866800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "12时17分"
+        },
+        {
+          "title": "美联储正在扼杀美国经济？",
+          "url": "https://news.ifeng.com/c/8ylIVpO6sXU",
           "source": "凤凰网",
           "ranks": [
-            9
+            8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时02分"
+          "time_info": "12时17分"
         },
         {
-          "title": "AI基建遇阻：美国参议员霍利拟提议禁止新建数据中心，为期一年",
-          "url": "https://wallstreetcn.com/articles/3787726",
+          "title": "机构：日本央行过早加息可能破坏日本投资周期",
+          "url": "https://flash.jin10.com/detail/20261211115341224800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "12时17分"
+        },
+        {
+          "title": "内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系",
+          "url": "https://wallstreetcn.com/articles/3787856",
           "source": "华尔街见闻",
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时02分"
+          "time_info": "12时17分"
         },
         {
-          "title": "阿斯麦急了：美国这是在帮中国，我们恐不再领先",
-          "url": "https://news.ifeng.com/c/8yjYzH1UFmP",
-          "source": "凤凰网",
+          "title": "汽油价格大跌拉低美国11月整体CPI 核心通胀却持续升温 明年加息预期再起",
+          "url": "https://www.cls.cn/detail/2559048",
+          "source": "财联社热门",
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时02分"
+          "time_info": "12时17分"
         },
         {
-          "title": "南非标注“中国台湾”，民进党气急败坏",
-          "url": "https://news.ifeng.com/c/8yjUqz4HwcP",
-          "source": "凤凰网",
-          "ranks": [
-            11
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "美国现任空军准将塔德·克拉克现身珠海航展观摩中国战机，他有何来头？此次现身释放了哪些信号？",
-          "url": "https://www.zhihu.com/question/2113657037091628893",
-          "source": "知乎",
-          "ranks": [
-            13
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "俄罗斯总统普京：俄罗斯国家福利基金今年增加1万亿卢布。明年，由于通胀涨幅超出预期，社会福利应会进一步调整。",
-          "url": "https://flash.jin10.com/detail/20261210182341209800",
+          "title": "日本央行发布薪资调查结果，支持进一步加息",
+          "url": "https://flash.jin10.com/detail/20261211114656276800",
           "source": "金十数据",
-          "ranks": [
-            14
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "美国白宫：总统特朗普表示，人工智能创新必须增强网络安全。 摩根大通首席执行官杰米·戴蒙表达了该集团进一步合作的承诺。 副总统万斯敦促行业领导人加强协调努力。",
-          "url": "https://wallstreetcn.com/livenews/3213033",
-          "source": "华尔街见闻-快讯",
           "ranks": [
             14
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时59分"
+          "time_info": "12时17分"
         },
         {
-          "title": "美国总统特朗普谈及袭击伊朗，宣称：或许还有另外一次要做。",
-          "url": "https://wallstreetcn.com/livenews/3213032",
-          "source": "华尔街见闻-快讯",
+          "title": "美国11月CPI同比上涨3.7%，美联储明年1月加息预期升温",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34670608",
+          "source": "澎湃新闻",
           "ranks": [
             15
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时59分"
+          "time_info": "12时17分"
         },
         {
-          "title": "美国参议院民主党人计划于2027年传唤保险公司CEO出席听证会",
-          "url": "https://wallstreetcn.com/livenews/3213029",
-          "source": "华尔街见闻-快讯",
+          "title": "如何评价高市早苗被《福布斯》评为「全球最具影响力女性」榜首，却被日媒和日本网友群嘲？",
+          "url": "https://www.zhihu.com/question/2114360448929764263",
+          "source": "知乎",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "12时17分"
+        },
+        {
+          "title": "中国女子日本遇袭被打进ICU",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374040&amp;topic_name=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E6%97%A5%E6%9C%AC%E9%81%87%E8%A2%AD%E8%A2%AB%E6%89%93%E8%BF%9BICU",
+          "source": "贴吧",
           "ranks": [
             17
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时59分"
+          "time_info": "12时17分"
         },
         {
-          "title": "特朗普：美联储正在全力扼杀美国经济",
-          "url": "https://wallstreetcn.com/livenews/3213027",
-          "source": "华尔街见闻-快讯",
+          "title": "美国顶流主播「甲亢哥」吃西湖醋鱼吃到后空翻，称这是完美的菜，这道菜符合多数外国食客的口味吗？",
+          "url": "https://www.zhihu.com/question/2113713744870166806",
+          "source": "知乎",
           "ranks": [
             18
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时59分"
+          "time_info": "12时17分"
         },
         {
-          "title": "据日本读卖新闻：日本国防安全支出将在2031财年前达到GDP的3%。",
-          "url": "https://flash.jin10.com/detail/20261210060939114800",
-          "source": "金十数据",
+          "title": "怎么看欧洲加速摆脱美国依赖，开源办公软件 LibreOffice 下载量同比暴涨 61.6%？",
+          "url": "https://www.zhihu.com/question/2114385545216513020",
+          "source": "知乎",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "12时17分"
+        },
+        {
+          "title": "日本央行表示，其于10月至11月进行的调查显示，地方许多中小企业预计2027财年的加薪幅度将维持在2026财年左右的水平。",
+          "url": "https://wallstreetcn.com/livenews/3213763",
+          "source": "华尔街见闻-快讯",
           "ranks": [
             21
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时59分"
+          "time_info": "12时17分"
         },
         {
-          "title": "俄罗斯总统普京：央行抗击通胀的努力正在取得成效。",
-          "url": "https://flash.jin10.com/detail/20261210181524488800",
+          "title": "机构：日元疲软症结或在日本投资不足，而非央行加息滞后",
+          "url": "https://flash.jin10.com/detail/20261211113558464800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "12时17分"
+        },
+        {
+          "title": "高盛：预计日本央行下周加息，明年3月和6月或继续加息",
+          "url": "https://flash.jin10.com/detail/20261211113314808800",
           "source": "金十数据",
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时02分"
+          "time_info": "12时17分"
         },
         {
-          "title": "摩根大通策略师看到美国博彩热潮的阴暗面",
-          "url": "https://wallstreetcn.com/livenews/3213020",
+          "title": "日本首相高市早苗：补充预算将仅限于真正必要的支出。",
+          "url": "https://wallstreetcn.com/livenews/3213754",
           "source": "华尔街见闻-快讯",
           "ranks": [
-            23
+            27
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时59分"
-        },
-        {
-          "title": "今天的美国为何如此暴力",
-          "url": "https://www.toutiao.com/trending/7717568292260417065/",
-          "source": "今日头条",
-          "ranks": [
-            26
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "美国副总统万斯向福克斯新闻透露其可能在2028参加总统大选的想法。详细内容将在北京时间今日（10日）上午十点在福克斯新闻播出。",
-          "url": "https://flash.jin10.com/detail/20261210060618981800",
-          "source": "金十数据",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时59分"
-        },
-        {
-          "title": "俄罗斯总统普京：预计年底通胀率为7.7%。",
-          "url": "https://flash.jin10.com/detail/20261210181336728800",
-          "source": "金十数据",
-          "ranks": [
-            26
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "俄罗斯总统普京：我正在尽一切努力保护央行免受外部压力。",
-          "url": "https://flash.jin10.com/detail/20261210181247093800",
-          "source": "金十数据",
-          "ranks": [
-            28
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "俄罗斯总统普京：今年俄罗斯经济将实现1%的温和正增长。",
-          "url": "https://flash.jin10.com/detail/20261210181028413800",
-          "source": "金十数据",
-          "ranks": [
-            30
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
+          "time_info": "12时17分"
         }
       ]
     },
     {
       "keyword_group": "玉柴 奇瑞",
-      "match_count": 2,
+      "match_count": 1,
       "titles": [
         {
           "title": "言短意长｜天津消协为何“硬刚”奇瑞汽车？",
           "url": "https://m.thepaper.cn/newsDetail_forward_34667707",
           "source": "澎湃新闻",
           "ranks": [
-            11
+            6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时02分"
-        },
-        {
-          "title": "天津消协为何“硬刚”奇瑞汽车",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%A9%E6%B4%A5%E6%B6%88%E5%8D%8F%E4%B8%BA%E4%BD%95%E2%80%9C%E7%A1%AC%E5%88%9A%E2%80%9D%E5%A5%87%E7%91%9E%E6%B1%BD%E8%BD%A6",
-          "source": "百度热搜",
-          "ranks": [
-            24
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时02分"
+          "time_info": "12时17分"
         }
       ]
     }
