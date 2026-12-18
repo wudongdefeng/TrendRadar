@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T02:33:08.494942+08:00",
-  "total_titles_processed": 299,
+  "generated_at": "2026-12-19T06:35:57.696677+08:00",
+  "total_titles_processed": 393,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 41,
+      "match_count": 71,
       "titles": [
         {
           "title": "日本北海道发生7.2级地震",
@@ -15,8 +15,8 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "中方回应日本新版“安保三文件”，用了4个“严重”",
@@ -26,19 +26,20 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？",
           "url": "https://www.zhihu.com/question/2116569673982657921",
           "source": "知乎",
           "ranks": [
-            1
+            1,
+            2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "日本7.2级强震画面：监控镜头明显晃动",
@@ -48,8 +49,41 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
+        },
+        {
+          "title": "日本7.2级地震画面：监控狂晃近30秒",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC7.2%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%94%BB%E9%9D%A2%EF%BC%9A%E7%9B%91%E6%8E%A7%E7%8B%82%E6%99%83%E8%BF%9130%E7%A7%92",
+          "source": "百度热搜",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
+        },
+        {
+          "title": "日本北海道发生7.2级地震",
+          "url": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E5%8F%91%E7%94%9F7.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
+          "source": "bilibili 热搜",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
+        },
+        {
+          "title": "日本政府正式确定新版安保三文件",
+          "url": "https://www.douyin.com/hot/2816440",
+          "source": "抖音",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "胡锡进：日本有几大糊涂，走不出来",
@@ -74,48 +108,37 @@
           "time_info": "[02时32分 ~ 02时33分]"
         },
         {
-          "title": "日本7.2级地震画面：监控狂晃近30秒",
-          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC7.2%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%94%BB%E9%9D%A2%EF%BC%9A%E7%9B%91%E6%8E%A7%E7%8B%82%E6%99%83%E8%BF%9130%E7%A7%92",
-          "source": "百度热搜",
+          "title": "15年内禁止引入中国汽车，美保护主义禁令被广泛批评，美国网民直言：美国人更想买中国车了",
+          "url": "https://wallstreetcn.com/livenews/3217871",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            4
+            1
           ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
-          "title": "日本北海道发生7.2级地震",
-          "url": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E5%8F%91%E7%94%9F7.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
-          "source": "bilibili 热搜",
+          "title": "金十提示：美国总统特朗普与韩国总统李在明讲话结束。",
+          "url": "https://flash.jin10.com/detail/20261219054932095800",
+          "source": "金十数据",
           "ranks": [
-            4
+            2
           ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
-          "title": "日本政府正式确定新版安保三文件",
-          "url": "https://www.douyin.com/hot/2816440",
-          "source": "抖音",
+          "title": "美国总统特朗普：我现在是有史以来最受欢迎的。当我支持一位共和党人时，那位共和党人总是赢。",
+          "url": "https://flash.jin10.com/detail/20261219054733445800",
+          "source": "金十数据",
           "ranks": [
-            5
+            3
           ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
-        },
-        {
-          "title": "日本北海道附近海域发生 7.2 级地震，目前情况如何？震感强烈吗？",
-          "url": "https://www.zhihu.com/question/2117365101670036516",
-          "source": "知乎",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国交通部长Duffy：（圣诞节）假日航空旅行预计将达到20年来的最繁忙水平。",
@@ -124,9 +147,20 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "俄罗斯明年将在远东军演，日本担忧：或包括南千岛群岛",
+          "url": "https://news.ifeng.com/c/8yxoppIWriT",
+          "source": "凤凰网",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国交通部长达菲：在11月13日因电信故障导致全国范围航班停飞后，交通部正在对监管工作进行重大调整。",
@@ -135,20 +169,43 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
         },
         {
-          "title": "日本正式修订安保三文件",
-          "url": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%BC%8F%E4%BF%AE%E8%AE%A2%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6",
-          "source": "bilibili 热搜",
+          "title": "美国总统特朗普：我们想帮助韩国，但这必须是一笔公平的交易。",
+          "url": "https://flash.jin10.com/detail/20261219054707147800",
+          "source": "金十数据",
           "ranks": [
-            6
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普：我们在付钱给韩国人来保护他们。我们不能这样做。这没有经济意义。",
+          "url": "https://flash.jin10.com/detail/20261219054656828800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "日本北海道附近海域发生 7.2 级地震，目前情况如何？震感强烈吗？",
+          "url": "https://www.zhihu.com/question/2117365101670036516",
+          "source": "知乎",
+          "ranks": [
+            5,
+            9
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "美国四州起诉中美9家AI巨头",
@@ -158,8 +215,8 @@
             6
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "美国批准“验血查癌”",
@@ -169,30 +226,44 @@
             7
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "美国为何突然愿意卖芯片给中国",
           "url": "https://www.toutiao.com/trending/7720143921174938121/",
           "source": "今日头条",
           "ranks": [
-            8
+            8,
+            7
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
+        },
+        {
+          "title": "日本正式修订安保三文件",
+          "url": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%BC%8F%E4%BF%AE%E8%AE%A2%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6",
+          "source": "bilibili 热搜",
+          "ranks": [
+            6,
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "日本北海道7.2级地震",
           "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87%23&t=31&band_rank=9&Refer=top",
           "source": "微博",
           "ranks": [
-            9
+            9,
+            8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "投票比例为7-2！日本央行加息25个基点至1.5%，创1989年泡沫经济时期以来最快的货币收紧步伐",
@@ -202,8 +273,8 @@
             10
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "12岁与17岁的法律分野，难以认定的仇恨犯罪：梁杰财案拷问美国司法",
@@ -213,8 +284,8 @@
             12
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "日本通过新版“安保三文件”",
@@ -224,8 +295,20 @@
             18
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
+        },
+        {
+          "title": "专家：日本逐步完善核武战备",
+          "url": "https://www.toutiao.com/trending/7720636309139623443/",
+          "source": "今日头条",
+          "ranks": [
+            27,
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[02时32分 ~ 06时35分]"
         },
         {
           "title": "中方回应日本新安保三文件：严正交涉",
@@ -239,24 +322,13 @@
           "time_info": "[02时32分 ~ 02时33分]"
         },
         {
-          "title": "专家：日本逐步完善核武战备",
-          "url": "https://www.toutiao.com/trending/7720636309139623443/",
-          "source": "今日头条",
-          "ranks": [
-            27
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时32分 ~ 02时33分]"
-        },
-        {
           "title": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军对首都萨那以及塔伊兹、拉赫、萨达、哈贾、霍代达和阿尔乔夫等省份进行了132次空袭和导弹攻击，目标是民用设施。自冲突升级以来，沙特-美国联军的空袭和导弹攻击总数已达到8300次。",
           "url": "https://flash.jin10.com/detail/20261219021423374800",
           "source": "金十数据",
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
         },
@@ -267,7 +339,7 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
         },
@@ -278,7 +350,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
         },
@@ -289,7 +361,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
         },
@@ -300,9 +372,20 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "斯泰兰蒂斯Stellantis NV打算1月份对美国汽车涨价至少2%，本次涨价与AI驱动的芯片成本上涨有关。",
+          "url": "https://wallstreetcn.com/livenews/3217862",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "据贝克休斯：美国能源企业连续第二周增加钻机数量。",
@@ -311,9 +394,20 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：正在考虑约10人担任美国常驻联合国代表。",
+          "url": "https://flash.jin10.com/detail/20261219054316692800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国至12月18日当周总钻井总数 612口，前值608口。",
@@ -322,9 +416,20 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：未考虑提名美国联邦住房金融局局长普尔特出任美国常驻联合国代表。",
+          "url": "https://flash.jin10.com/detail/20261219054107042800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国参议院Warren：民主党成员们讨论如何解决债务上限问题。 我将于明年寻求废除债务上限。",
@@ -333,7 +438,7 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
         },
@@ -344,9 +449,20 @@
           "ranks": [
             13
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：必须理顺与韩国的贸易逆差。如果无法谈成，我们将不得不离开韩国。",
+          "url": "https://flash.jin10.com/detail/20261219054032340800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国至12月18日当周石油钻井总数 476口，前值472口。",
@@ -355,9 +471,42 @@
           "ranks": [
             14
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：我们花在愚蠢利息上的所有钱，应该用来还债，那样我们的债务就能还清。",
+          "url": "https://flash.jin10.com/detail/20261219054001208800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普：我通过代表们与英伟达CEO黄仁勋对话。",
+          "url": "https://wallstreetcn.com/livenews/3217856",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普：美联储理事库克不适合继续担任现职。",
+          "url": "https://flash.jin10.com/detail/20261219053853865800",
+          "source": "金十数据",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国国会预算办公室上调增长和通胀预期，料明年二季度利率升至4.5%",
@@ -366,9 +515,20 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：不想讨论古巴问题。 古巴可能不到两年就会发生重大变化。",
+          "url": "https://wallstreetcn.com/livenews/3217855",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "据报道，白俄罗斯和阿塞拜疆外长通电话。",
@@ -377,9 +537,31 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：我们在伊朗开始的工作将不会面临任何困难。",
+          "url": "https://flash.jin10.com/detail/20261219053830510800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普：再过两周，伊朗将没有石油。",
+          "url": "https://wallstreetcn.com/livenews/3217854",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "俄罗斯常驻联合国安理会代表呼吁立即停止黎巴嫩与以色列边境的敌对行动。",
@@ -388,9 +570,20 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：与韩国的关系对美国不公平。",
+          "url": "https://flash.jin10.com/detail/20261219053818104800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国民主党参议员沃伦：将于明年寻求废除债务上限。",
@@ -399,9 +592,20 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：再过两周，伊朗将没有石油。<br/>",
+          "url": "https://flash.jin10.com/detail/20261219053722885800",
+          "source": "金十数据",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国参议院民主党领袖舒默：我们将在新国会上任后的前六个月探索强大的人工智能（AI）防护栏。 我们将在前六个月内探索强有力的人工智能防护措施。",
@@ -410,9 +614,20 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：没有看到商务部长卢特尼克将责任归咎于贸易团队。",
+          "url": "https://wallstreetcn.com/livenews/3217852",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国至12月18日当周石油钻井总数将于十分钟后公布。",
@@ -421,9 +636,20 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：通过代表与英伟达(NVDA.O)CEO黄仁勋交谈。",
+          "url": "https://flash.jin10.com/detail/20261219053635012800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "美国民主党参议员沃伦：民主党成员们讨论如何解决债务上限问题。",
@@ -432,7 +658,7 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
         },
@@ -443,9 +669,108 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：（关于贝森特与卢特尼克的分歧）已基本理顺。",
+          "url": "https://flash.jin10.com/detail/20261219053515972800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普谈人工智能（AI）护栏：我们将以两党合作的方式推进。",
+          "url": "https://wallstreetcn.com/livenews/3217849",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普：我认为古巴可能会发生一些戏剧性的积极事情。",
+          "url": "https://flash.jin10.com/detail/20261219053400740800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普：（关于古巴）你们将会看到成果，而不是空谈。",
+          "url": "https://flash.jin10.com/detail/20261219053329582800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普：（关于可能对古巴采取军事行动）不想讨论。",
+          "url": "https://flash.jin10.com/detail/20261219053212526800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "俄罗斯明年将在远东举行大规模军演",
+          "url": "https://www.toutiao.com/trending/7720398424931779110/",
+          "source": "今日头条",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普：加拿大没有任何我们需要的东西。 与加拿大的谈判仍有一段路要走。 美国可以与加拿大达成协议，但必须是一份合适的协议。 我们被坑了，我们想扯平。",
+          "url": "https://wallstreetcn.com/livenews/3217842",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "中方回应日本通过新版“安保三文件”",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%97%A5%E6%9C%AC%E9%80%9A%E8%BF%87%E6%96%B0%E7%89%88%E2%80%9C%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E2%80%9D",
+          "source": "百度热搜",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
+        },
+        {
+          "title": "日本北海道7.2级地震现场画面",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2%23&t=31&band_rank=27&Refer=top",
+          "source": "微博",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         },
         {
           "title": "加拿大将对含俄罗斯原料的钢铁和铝征收25%的关税。",
@@ -454,9 +779,20 @@
           "ranks": [
             27
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "美国总统特朗普：与李在明保持良好关系。",
+          "url": "https://wallstreetcn.com/livenews/3217840",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "06时35分"
         }
       ]
     }
