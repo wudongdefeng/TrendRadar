@@ -1,24 +1,12 @@
 {
-  "generated_at": "2026-12-18T14:05:46.211583+08:00",
-  "total_titles_processed": 687,
+  "generated_at": "2026-12-18T21:32:50.841881+08:00",
+  "total_titles_processed": 918,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 67,
+      "match_count": 92,
       "titles": [
-        {
-          "title": "如何看待美国总统特朗普在《爱泼斯坦档案透明法案 II》即将生效前几分钟将其否决？",
-          "url": "https://www.zhihu.com/question/2116885433758111387",
-          "source": "知乎",
-          "ranks": [
-            3,
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[08时04分 ~ 14时05分]"
-        },
         {
           "title": "鲁比奥会竞选美国总统吗",
           "url": "https://search.bilibili.com/all?keyword=%E9%B2%81%E6%AF%94%E5%A5%A5%E4%BC%9A%E7%AB%9E%E9%80%89%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%90%97",
@@ -29,6 +17,42 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[04时14分 ~ 08时05分]"
+        },
+        {
+          "title": "如何看待美国总统特朗普在《爱泼斯坦档案透明法案 II》即将生效前几分钟将其否决？",
+          "url": "https://www.zhihu.com/question/2116885433758111387",
+          "source": "知乎",
+          "ranks": [
+            3,
+            2,
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[08时04分 ~ 21时32分]"
+        },
+        {
+          "title": "如何看待媒体曝美国科学家为了研究悲伤，杀死了十二只郊狼的终生伴侣？",
+          "url": "https://www.zhihu.com/question/2116132578923233785",
+          "source": "知乎",
+          "ranks": [
+            3,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[14时05分 ~ 21时32分]"
+        },
+        {
+          "title": "日本北海道发生7.2级地震",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E5%8F%91%E7%94%9F7.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
+          "source": "百度热搜",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "美国总统特朗普：我认为不必对美国商务部长卢特尼克发布赦免令。",
@@ -48,9 +72,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
+        },
+        {
+          "title": "美国白宫国家经济委员会主任哈塞特：尊重美联储的独立性。",
+          "url": "https://flash.jin10.com/detail/20261218212203199800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "美国司法部长Todd Blanche：美国商务部长Howard Lutnick的言论并没有让我感到意外。 没有证据表明黄仁勋犯有任何罪行。 如果有足够的证据提起诉讼，就会起诉。 英伟达是良好的企业公民。",
@@ -75,6 +110,17 @@
           "time_info": "04时14分"
         },
         {
+          "title": "美国白宫国家经济委员会主任哈塞特：就业达到最大化时，增长自然会出现一定放缓。",
+          "url": "https://flash.jin10.com/detail/20261218212123140800",
+          "source": "金十数据",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "美国国务院经济事务官员Helberg将离开特朗普政府。（ABC）",
           "url": "https://wallstreetcn.com/livenews/3217166",
           "source": "华尔街见闻-快讯",
@@ -84,6 +130,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "08时05分"
+        },
+        {
+          "title": "“成熟一代”？日本拟为65岁至74岁人群冠新名",
+          "url": "https://wallstreetcn.com/livenews/3217672",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "美国众议院第3次否决《国防授权法案》（NDAA），市场聚焦芯片出口管制新规（MATCH）走向",
@@ -121,17 +178,6 @@
           "time_info": "04时14分"
         },
         {
-          "title": "如何看待媒体曝美国科学家为了研究悲伤，杀死了十二只郊狼的终生伴侣？",
-          "url": "https://www.zhihu.com/question/2116132578923233785",
-          "source": "知乎",
-          "ranks": [
-            3
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时05分"
-        },
-        {
           "title": "日本最害怕的事，还是来了",
           "url": "https://news.ifeng.com/c/8yvx1utvuQb",
           "source": "凤凰网",
@@ -144,6 +190,17 @@
           "time_info": "[04时14分 ~ 08时05分]"
         },
         {
+          "title": "专家：日本纸面保留“无核三原则”，将引进渐进式核潜艇",
+          "url": "https://original.ifeng.com/c/8yxbLBJmjHr",
+          "source": "凤凰网",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "美国总统特朗普：迄今为止对沃什担任美联储主席的表现感到失望。",
           "url": "https://flash.jin10.com/detail/20261218040701482800",
           "source": "金十数据",
@@ -153,6 +210,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时14分"
+        },
+        {
+          "title": "美国白宫国家经济委员会主任哈塞特：就业市场表明我们正接近充分就业。",
+          "url": "https://flash.jin10.com/detail/20261218212028905800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "美国总统特朗普宣扬今日的股市涨幅。",
@@ -177,17 +245,6 @@
           "time_info": "08时05分"
         },
         {
-          "title": "美国四州起诉中美9家AI巨头",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375042&amp;topic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4",
-          "source": "贴吧",
-          "ranks": [
-            4
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时05分"
-        },
-        {
           "title": "美国总统特朗普：将否决民主党提出的增税提案。",
           "url": "https://flash.jin10.com/detail/20261218040632393800",
           "source": "金十数据",
@@ -199,6 +256,17 @@
           "time_info": "04时14分"
         },
         {
+          "title": "加拿大10月零售销售月率、美国第三季度经常帐将于十分钟后公布。",
+          "url": "https://flash.jin10.com/detail/20261218212000000800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "日本11月CPI(除生鲜食品及能源)同比 2.2%，预期 2.2%，前值 2.2%。",
           "url": "https://wallstreetcn.com/livenews/3217161",
           "source": "华尔街见闻-快讯",
@@ -208,6 +276,29 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "08时05分"
+        },
+        {
+          "title": "美国国务卿鲁比奥据悉倾向于放弃2028年竞选总统 顾虑届时共和党选情不利",
+          "url": "https://wallstreetcn.com/livenews/3217668",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
+          "title": "美国四州起诉中美9家AI巨头",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375042&amp;topic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4",
+          "source": "贴吧",
+          "ranks": [
+            4,
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[14时05分 ~ 21时32分]"
         },
         {
           "title": "王大陆",
@@ -291,6 +382,17 @@
           "time_info": "[08时04分 ~ 08时05分]"
         },
         {
+          "title": "31年新高！日本央行加息25基点 明年更多加息已在路上？",
+          "url": "https://www.cls.cn/detail/2565813",
+          "source": "财联社热门",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "美国总统特朗普：不知道美联储是否有能力做到。",
           "url": "https://flash.jin10.com/detail/20261218040515008800",
           "source": "金十数据",
@@ -302,6 +404,17 @@
           "time_info": "04时14分"
         },
         {
+          "title": "美国白宫国家经济委员会主任哈塞特：怀疑美联储可能操之过急。",
+          "url": "https://flash.jin10.com/detail/20261218211935639800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "日本11月CPI同比 2.5%，预期 2.5%，前值 2.3%。",
           "url": "https://wallstreetcn.com/livenews/3217160",
           "source": "华尔街见闻-快讯",
@@ -311,6 +424,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "08时05分"
+        },
+        {
+          "title": "日本气象厅：北海道附近海域发生7.2级地震",
+          "url": "https://wallstreetcn.com/livenews/3217667",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "美国总统特朗普：如果美联储开始降息，我们将迅速开始偿还债务。",
@@ -335,6 +459,17 @@
           "time_info": "08时05分"
         },
         {
+          "title": "美国白宫国家经济委员会主任哈塞特：过去6个月整体CPI同比涨幅仅为1.9%。",
+          "url": "https://flash.jin10.com/detail/20261218211735056800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "美国总统特朗普：我们应该拥有最低的利率。",
           "url": "https://flash.jin10.com/detail/20261218040340935800",
           "source": "金十数据",
@@ -357,6 +492,17 @@
           "time_info": "08时05分"
         },
         {
+          "title": "美国白宫国家经济委员会主任哈塞特：前瞻性通胀方面有很多好消息。",
+          "url": "https://flash.jin10.com/detail/20261218211657085800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "日本经济财政大臣城内实：拒绝就日本央行政策及其经济影响置评。",
           "url": "https://flash.jin10.com/detail/20261218075706771800",
           "source": "金十数据",
@@ -374,9 +520,20 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
+        },
+        {
+          "title": "美国白宫国家经济委员会主任哈塞特：美联储的决策可能仍在沿用“过时”的思维。",
+          "url": "https://flash.jin10.com/detail/20261218211647336800",
+          "source": "金十数据",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "继美国众议院之后，参议院也推翻总统特朗普“否决爱泼斯坦法案”的做法。",
@@ -423,13 +580,35 @@
           "time_info": "04时14分"
         },
         {
+          "title": "日本气象厅称日本北海道近海发生地震。",
+          "url": "https://wallstreetcn.com/livenews/3217662",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
+          "title": "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？",
+          "url": "https://www.zhihu.com/question/2116569673982657921",
+          "source": "知乎",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "演员王大陆辟谣死刑传言",
           "url": "https://www.toutiao.com/trending/7720439458503331391/",
           "source": "今日头条",
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -440,9 +619,20 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
+        },
+        {
+          "title": "美国白宫国家经济委员会主任哈塞特：有理由认为美联储可以按兵不动、降息或加息。",
+          "url": "https://flash.jin10.com/detail/20261218211521317800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "近80个美国政府机构，遭黑客攻击",
@@ -473,9 +663,20 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
+        },
+        {
+          "title": "12岁与17岁的法律分野，难以认定的仇恨犯罪：梁杰财案拷问美国司法",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34719929",
+          "source": "澎湃新闻",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "美国众议院情报委员会主席：有关黄仁勋听证会的报道断章取义。",
@@ -487,6 +688,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时14分"
+        },
+        {
+          "title": "日本北海道7.2级地震",
+          "url": "https://www.douyin.com/hot/2817386",
+          "source": "抖音",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "美国总统特朗普：认为美国商务部长卢特尼克为自己辩护得很好。",
@@ -517,7 +729,7 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -531,6 +743,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时14分"
+        },
+        {
+          "title": "美国将建立人工智能供应链中断预警平台",
+          "url": "https://flash.jin10.com/detail/20261218211125005800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "输油管道企业力推美国合同规则大修",
@@ -555,6 +778,28 @@
           "time_info": "04时14分"
         },
         {
+          "title": "日本地震可能会在震源周围引发局地海啸，但不会对我国沿岸造成影响",
+          "url": "https://flash.jin10.com/detail/20261218210750084800",
+          "source": "金十数据",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
+          "title": "美国海啸预警系统：千岛群岛附近发生7.2级地震后发布海啸威胁预警。",
+          "url": "https://flash.jin10.com/detail/20261218210738342800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "美国总统特朗普：杰弗里·爱泼斯坦不是我的朋友。",
           "url": "https://flash.jin10.com/detail/20261218034206968800",
           "source": "金十数据",
@@ -572,9 +817,20 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
+        },
+        {
+          "title": "日本气象厅：北海道东部近海发生7.2级地震，最大震度为5+。",
+          "url": "https://flash.jin10.com/detail/20261218210216223800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "美国总统特朗普：国会推翻对爱泼斯坦文件法案的否决并不令人意外。",
@@ -594,7 +850,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -605,7 +861,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -616,7 +872,7 @@
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -627,7 +883,7 @@
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -660,7 +916,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -682,7 +938,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -698,6 +954,17 @@
           "time_info": "08时05分"
         },
         {
+          "title": "俄罗斯央行：截至12月1日，俄罗斯黄金储备为7240万金衡盎司。",
+          "url": "https://flash.jin10.com/detail/20261218210041034800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
+        },
+        {
           "title": "诺和诺德下一代强效减重注射剂Glemway获美国批准",
           "url": "https://wallstreetcn.com/livenews/3217139",
           "source": "华尔街见闻-快讯",
@@ -707,6 +974,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "08时05分"
+        },
+        {
+          "title": "外交部连用4个“不”回应日本",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E7%94%A84%E4%B8%AA%E2%80%9C%E4%B8%8D%E2%80%9D%E5%9B%9E%E5%BA%94%E6%97%A5%E6%9C%AC",
+          "source": "百度热搜",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时32分"
         },
         {
           "title": "日本11月核心CPI年率 2.6%，预期2.60%，前值2.20%。",
@@ -737,7 +1015,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         },
@@ -748,7 +1026,7 @@
           "ranks": [
             29
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时05分"
         }
