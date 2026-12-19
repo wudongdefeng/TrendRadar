@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T15:17:42.580789+08:00",
-  "total_titles_processed": 773,
+  "generated_at": "2026-12-19T21:46:09.069305+08:00",
+  "total_titles_processed": 995,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 93,
+      "match_count": 116,
       "titles": [
         {
           "title": "中方回应日本新版“安保三文件”，用了4个“严重”",
@@ -44,6 +44,20 @@
           "time_info": "[06时35分 ~ 15时17分]"
         },
         {
+          "title": "美国四州起诉中美9家AI巨头",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375042&amp;topic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4",
+          "source": "贴吧",
+          "ranks": [
+            6,
+            7,
+            17,
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 8,
+          "time_info": "[02时32分 ~ 21时46分]"
+        },
+        {
           "title": "日本北海道发生7.2级地震",
           "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E5%8F%91%E7%94%9F7.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
           "source": "百度热搜",
@@ -53,6 +67,17 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[02时32分 ~ 06时35分]"
+        },
+        {
+          "title": "特朗普：芯片是中国制造的，确切来说是中国台湾",
+          "url": "https://news.ifeng.com/c/8yyoM7CS8iK",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[15时17分 ~ 21时46分]"
         },
         {
           "title": "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？",
@@ -76,6 +101,18 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[02时32分 ~ 06时35分]"
+        },
+        {
+          "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
+          "url": "https://wallstreetcn.com/articles/3788491",
+          "source": "华尔街见闻",
+          "ranks": [
+            4,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[15时17分 ~ 21时46分]"
         },
         {
           "title": "那条准确预测美国最近十次衰退的曲线，可能又要倒挂了",
@@ -112,6 +149,17 @@
           "time_info": "[02时32分 ~ 09时51分]"
         },
         {
+          "title": "特朗普说芯片产自中国台湾",
+          "url": "https://www.toutiao.com/trending/7720983338218950171/",
+          "source": "今日头条",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
           "title": "胡锡进：日本有几大糊涂，走不出来",
           "url": "https://news.ifeng.com/c/8yxol5j2P18",
           "source": "凤凰网",
@@ -121,6 +169,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[02时32分 ~ 02时33分]"
+        },
+        {
+          "title": "特朗普警告韩国：如不消除对美贸易顺差，美国就撤军",
+          "url": "https://news.ifeng.com/c/8yz7uKPmleg",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
         },
         {
           "title": "专家：日本纸面保留“无核三原则”，将引进渐进式核潜艇",
@@ -146,28 +205,15 @@
           "time_info": "[02时32分 ~ 15时17分]"
         },
         {
-          "title": "美国四州起诉中美9家AI巨头",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375042&amp;topic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4",
-          "source": "贴吧",
-          "ranks": [
-            6,
-            7,
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 6,
-          "time_info": "[02时32分 ~ 15时17分]"
-        },
-        {
-          "title": "特朗普：芯片是中国制造的，确切来说是中国台湾",
-          "url": "https://news.ifeng.com/c/8yyoM7CS8iK",
+          "title": "日媒披露：日本防卫省盯上了硫磺岛",
+          "url": "https://news.ifeng.com/c/8yzGC2GJku0",
           "source": "凤凰网",
           "ranks": [
-            1
+            5
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时17分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
         },
         {
           "title": "扎哈罗娃：对塞尔维亚军工厂事故存在“俄罗斯痕迹”的说法表示愤怒",
@@ -176,7 +222,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
         },
@@ -194,6 +240,17 @@
           "time_info": "[02时32分 ~ 15时17分]"
         },
         {
+          "title": "媒体调查：美国DSA立场选民与其他民主党人政策优先事项分歧明显",
+          "url": "https://wallstreetcn.com/livenews/3218002",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时46分"
+        },
+        {
           "title": "美国交通部长Duffy：（圣诞节）假日航空旅行预计将达到20年来的最繁忙水平。",
           "url": "https://wallstreetcn.com/livenews/3217795",
           "source": "华尔街见闻-快讯",
@@ -205,15 +262,16 @@
           "time_info": "02时33分"
         },
         {
-          "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
-          "url": "https://wallstreetcn.com/articles/3788491",
-          "source": "华尔街见闻",
+          "title": "日本发生8级或以上大地震概率提高",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98",
+          "source": "百度热搜",
           "ranks": [
-            4
+            19,
+            1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时17分"
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[15时17分 ~ 21时46分]"
         },
         {
           "title": "美国交通部长达菲：在11月13日因电信故障导致全国范围航班停飞后，交通部正在对监管工作进行重大调整。",
@@ -233,9 +291,20 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
+        },
+        {
+          "title": "乌克兰总参谋部称，乌军打击了俄罗斯克拉斯诺达尔地区的伊尔斯基炼油厂。",
+          "url": "https://flash.jin10.com/detail/20261219212521190800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时46分"
         },
         {
           "title": "美国为何突然愿意卖芯片给中国",
@@ -299,6 +368,19 @@
           "is_new": false,
           "appearance_count": 5,
           "time_info": "[02时32分 ~ 09时51分]"
+        },
+        {
+          "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34734069",
+          "source": "澎湃新闻",
+          "ranks": [
+            18,
+            15,
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[09时50分 ~ 21时46分]"
         },
         {
           "title": "15年内禁止引入中国汽车，美保护主义禁令被广泛批评，美国网民直言：美国人更想买中国车了",
@@ -372,16 +454,16 @@
           "time_info": "[02时32分 ~ 06时35分]"
         },
         {
-          "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34734069",
-          "source": "澎湃新闻",
+          "title": "朝鲜俄罗斯韩国同一天谴责日本",
+          "url": "https://www.toutiao.com/trending/7720889817245073449/",
+          "source": "今日头条",
           "ranks": [
-            18,
-            15
+            27,
+            18
           ],
           "is_new": false,
           "appearance_count": 3,
-          "time_info": "[09时50分 ~ 15时17分]"
+          "time_info": "[15时17分 ~ 21时46分]"
         },
         {
           "title": "专家：日本逐步完善核武战备",
@@ -394,6 +476,105 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[02时32分 ~ 06时35分]"
+        },
+        {
+          "title": "中领馆提醒：未来一周，日本发生8级或以上大地震概率提高",
+          "url": "https://news.ifeng.com/c/8yz6ryaK426",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "民众批高市：这样的人当上首相，是日本的耻辱",
+          "url": "https://original.ifeng.com/c/8yz9nohAGak",
+          "source": "凤凰网",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "日本约80人代表团明起访华",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E",
+          "source": "百度热搜",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "日本自卫队员遭霸凌视频曝光",
+          "url": "https://news.ifeng.com/c/8yz3jf7dXgr",
+          "source": "凤凰网",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34741308",
+          "source": "澎湃新闻",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "女儿遭“殴打”后，美国女子枪杀两女孩，死者年仅12岁和14岁",
+          "url": "https://news.ifeng.com/c/8yz70LusVll",
+          "source": "凤凰网",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "日本将引进运输机发射的远程导弹，专家：打造“准战略轰炸机”",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34732802",
+          "source": "澎湃新闻",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "一场悲剧，三重视角：美国华人、韩裔与东南亚裔如何谈论梁杰财案",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34733057",
+          "source": "澎湃新闻",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "日本扩军备武威胁世界",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%89%A9%E5%86%9B%E5%A4%87%E6%AD%A6%E5%A8%81%E8%83%81%E4%B8%96%E7%95%8C",
+          "source": "百度热搜",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
         },
         {
           "title": "日本7.2级强震：监控镜头明显晃动",
@@ -418,13 +599,46 @@
           "time_info": "[02时32分 ~ 02时33分]"
         },
         {
+          "title": "美国为何将12家中企列入实体清单",
+          "url": "https://www.toutiao.com/trending/7720990363992722986/",
+          "source": "今日头条",
+          "ranks": [
+            22
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "美国女子为护女开枪打死两女孩",
+          "url": "https://www.toutiao.com/trending/7720890606415266354/",
+          "source": "今日头条",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
+          "title": "日本疯狂扩军背后的经济逻辑",
+          "url": "https://www.toutiao.com/trending/7720973581512871474/",
+          "source": "今日头条",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[21时45分 ~ 21时46分]"
+        },
+        {
           "title": "美国为何愿向中国出口更多芯片",
           "url": "https://www.toutiao.com/trending/7720649089515520010/",
           "source": "今日头条",
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
         },
@@ -435,7 +649,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
         },
@@ -446,7 +660,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
         },
@@ -484,6 +698,17 @@
           "time_info": "02时33分"
         },
         {
+          "title": "据俄罗斯媒体19日报道，莫斯科市中心一餐厅当天发生火灾，已致9人受伤。",
+          "url": "https://flash.jin10.com/detail/20261219210901673800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时46分"
+        },
+        {
           "title": "美国天然气钻井数 126。",
           "url": "https://wallstreetcn.com/livenews/3217788",
           "source": "华尔街见闻-快讯",
@@ -493,6 +718,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "02时33分"
+        },
+        {
+          "title": "罗马尼亚总统称俄罗斯对黑海船只发动无人机袭击。",
+          "url": "https://flash.jin10.com/detail/20261219210829723800",
+          "source": "金十数据",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时46分"
         },
         {
           "title": "美国总钻井数 612。",
@@ -523,7 +759,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
         },
@@ -556,7 +792,7 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
         },
@@ -666,7 +902,7 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
         },
@@ -713,6 +949,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "06时35分"
+        },
+        {
+          "title": "美国总统特朗普家族的阿联酋商业伙伴被指在争夺委内瑞拉金矿的过程中获得了“捷径”。（华尔街日报）",
+          "url": "https://wallstreetcn.com/livenews/3217988",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时46分"
         },
         {
           "title": "据报道，白俄罗斯和阿塞拜疆外长通电话。",
@@ -825,17 +1072,6 @@
           "time_info": "06时35分"
         },
         {
-          "title": "日本发生8级或以上大地震概率提高",
-          "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98",
-          "source": "百度热搜",
-          "ranks": [
-            19
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时17分"
-        },
-        {
           "title": "美国至12月18日当周石油钻井总数将于十分钟后公布。",
           "url": "https://flash.jin10.com/detail/20261219015000000800",
           "source": "金十数据",
@@ -864,9 +1100,20 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
+        },
+        {
+          "title": "NASA数据显示 俄罗斯南部伊尔斯基炼油厂可能发生火灾",
+          "url": "https://flash.jin10.com/detail/20261219200333584800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时46分"
         },
         {
           "title": "美国民主党参议员沃伦：民主党成员们讨论如何解决债务上限问题。",
@@ -946,6 +1193,17 @@
           "time_info": "09时51分"
         },
         {
+          "title": "美国拟驱逐未获永居身份的索马里难民",
+          "url": "https://wallstreetcn.com/livenews/3217978",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时46分"
+        },
+        {
           "title": "美国总统特朗普：（关于古巴）你们将会看到成果，而不是空谈。",
           "url": "https://flash.jin10.com/detail/20261219053329582800",
           "source": "金十数据",
@@ -963,9 +1221,20 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "15时17分"
+        },
+        {
+          "title": "泡泡玛特美国首家旗舰店开业 段永平王宁现身开业仪式",
+          "url": "https://flash.jin10.com/detail/20261219195348420800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时46分"
         },
         {
           "title": "美国总统特朗普：（关于可能对古巴采取军事行动）不想讨论。",
@@ -999,17 +1268,6 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "06时35分"
-        },
-        {
-          "title": "朝鲜俄罗斯韩国同一天谴责日本",
-          "url": "https://www.toutiao.com/trending/7720889817245073449/",
-          "source": "今日头条",
-          "ranks": [
-            27
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时17分"
         },
         {
           "title": "中方回应日本通过新版“安保三文件”",
