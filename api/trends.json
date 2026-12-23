@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-23T05:47:21.508456+08:00",
-  "total_titles_processed": 437,
+  "generated_at": "2026-12-23T09:55:48.566128+08:00",
+  "total_titles_processed": 619,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 55,
+      "match_count": 66,
       "titles": [
         {
           "title": "美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制",
           "url": "https://wallstreetcn.com/articles/3788651",
           "source": "华尔街见闻",
           "ranks": [
-            1
+            1,
+            2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时24分 ~ 05时47分]"
+          "appearance_count": 3,
+          "time_info": "[00时24分 ~ 09时55分]"
         },
         {
           "title": "美国会通过芯片管制法案，费半跌5%，英伟达跌超4%，油价日内涨4%，美债上涨",
@@ -31,13 +32,37 @@
           "time_info": "[00时24分 ~ 05时47分]"
         },
         {
+          "title": "美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
+          "url": "https://www.zhihu.com/question/2115228937928307967",
+          "source": "知乎",
+          "ranks": [
+            20,
+            3,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时24分 ~ 09时55分]"
+        },
+        {
+          "title": "特朗普：以色列非常成功，今后不再需要美国提供资金",
+          "url": "https://news.ifeng.com/c/8z5DA7aT99O",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        },
+        {
           "title": "美国电网运营商PJM表示，预计电力缺口几乎翻倍至16313兆瓦。",
           "url": "https://flash.jin10.com/detail/20261223051229182800",
           "source": "金十数据",
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -53,13 +78,24 @@
           "time_info": "00时24分"
         },
         {
+          "title": "巴西和美国同意给予对方大使签证",
+          "url": "https://wallstreetcn.com/livenews/3219438",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        },
+        {
           "title": "美国电网运营商PJM表示，美国最大电力拍卖价格创下每兆瓦日337.83美元的新纪录。",
           "url": "https://flash.jin10.com/detail/20261223051059441800",
           "source": "金十数据",
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -81,9 +117,31 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
+        },
+        {
+          "title": "AI资本开支已“传染”全市场！高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀",
+          "url": "https://wallstreetcn.com/articles/3788694",
+          "source": "华尔街见闻",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        },
+        {
+          "title": "俄罗斯：日本积极向乌提供资金支持，这是公然不友好",
+          "url": "https://news.ifeng.com/c/8z56BBJs8by",
+          "source": "凤凰网",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "【今日重点关注的财经数据与事件：2026年12月23日 周三】 ① 05:30 美国至12月18日当周API原油库存 ② 06:00 美国总统特朗普会见以色列总理埃森科特 ③ 17:00 瑞士12月ZEW投资者信心指数 ④ 21:30 加拿大10月GDP月率 ⑤ 21:30 美国至12月19日当周初请失业金人数 ⑥ 21:30 美国11月核心PCE物价指数年率 ⑦ 21:30 美国11月个人支出月率 ⑧ 21:30 美国第三季度实际GDP年化季率终值 ⑨ 21:30 美国第三季度实际个人消费支出季率终值 ⑩ 21:30 美国第三季度核心PCE物价指数年化季率终值 ⑪ 21:30 美国11月核心PCE物价指数月率 ⑫ 21:30 美国11月耐用品订单月率 ⑬ 23:00 美国11月新屋销售总数年化 ⑭ 23:30 美国至12月18日当周EIA原油库存 ⑮ 23:30 美国至12月18日当周EIA库欣原油库存 ⑯ 23:30 美国至12月18日当周EIA战略石油储备库存 ⑰ 次日01:00 美国至12月18日当周EIA天然气库存 ⑱ 次日02:00 美国至12月25日当周石油钻井总数 ⑲ 次日02:30 加拿大央行公布货币政策会议纪要",
@@ -103,21 +161,9 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
-        },
-        {
-          "title": "美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
-          "url": "https://www.zhihu.com/question/2115228937928307967",
-          "source": "知乎",
-          "ranks": [
-            20,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时24分 ~ 05时47分]"
         },
         {
           "title": "甲亢哥日本直播崩溃吐槽",
@@ -125,11 +171,12 @@
           "source": "贴吧",
           "ranks": [
             6,
-            7
+            7,
+            9
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时24分 ~ 05时47分]"
+          "appearance_count": 3,
+          "time_info": "[00时24分 ~ 09时55分]"
         },
         {
           "title": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺",
@@ -143,6 +190,18 @@
           "time_info": "[00时24分 ~ 05时47分]"
         },
         {
+          "title": "“我们都是梁杰财！”华裔律师要求美国国会向华侨华人道歉",
+          "url": "https://news.ifeng.com/c/8z4cjIIMbkD",
+          "source": "凤凰网",
+          "ranks": [
+            7,
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[05时47分 ~ 09时55分]"
+        },
+        {
           "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
           "url": "https://wallstreetcn.com/articles/3788629",
           "source": "华尔街见闻",
@@ -152,6 +211,41 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[00时24分 ~ 05时47分]"
+        },
+        {
+          "title": "美国军营内被曝霉菌肆虐，5000名士兵紧急撤离",
+          "url": "https://news.ifeng.com/c/8z4fniNCAAj",
+          "source": "凤凰网",
+          "ranks": [
+            8,
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[05时47分 ~ 09时55分]"
+        },
+        {
+          "title": "乌克兰电诈产业曝光：每天向俄罗斯打800万通电话，连欧洲一起骗",
+          "url": "https://news.ifeng.com/c/8z4P1ERHo6H",
+          "source": "凤凰网",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[05时47分 ~ 09时55分]"
+        },
+        {
+          "title": "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？",
+          "url": "https://www.zhihu.com/question/2118649329435141534",
+          "source": "知乎",
+          "ranks": [
+            13,
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[05时47分 ~ 09时55分]"
         },
         {
           "title": "美国交通部启动无人机基础设施拨款计划。",
@@ -165,26 +259,15 @@
           "time_info": "00时24分"
         },
         {
-          "title": "“我们都是梁杰财！”华裔律师要求美国国会向华侨华人道歉",
-          "url": "https://news.ifeng.com/c/8z4cjIIMbkD",
-          "source": "凤凰网",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "05时47分"
-        },
-        {
-          "title": "美国军营内被曝霉菌肆虐，5000名士兵紧急撤离",
-          "url": "https://news.ifeng.com/c/8z4fniNCAAj",
-          "source": "凤凰网",
+          "title": "美国拟阻止中国公司远程使用美国AI算力？芯片管制是否影响贸易“休战”协议？外交部回应",
+          "url": "https://wallstreetcn.com/articles/3788665",
+          "source": "华尔街见闻",
           "ranks": [
             8
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "05时47分"
+          "time_info": "09时55分"
         },
         {
           "title": "提醒：北京时间05:30，美国石油协会（API）将发布行业版原油库存周报，非API会员最早可在05:32前后获得数据详情。",
@@ -193,7 +276,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -215,7 +298,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -259,7 +342,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -281,18 +364,7 @@
           "ranks": [
             11
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "05时47分"
-        },
-        {
-          "title": "乌克兰电诈产业曝光：每天向俄罗斯打800万通电话，连欧洲一起骗",
-          "url": "https://news.ifeng.com/c/8z4P1ERHo6H",
-          "source": "凤凰网",
-          "ranks": [
-            12
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -314,18 +386,7 @@
           "ranks": [
             13
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "05时47分"
-        },
-        {
-          "title": "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？",
-          "url": "https://www.zhihu.com/question/2118649329435141534",
-          "source": "知乎",
-          "ranks": [
-            13
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -336,7 +397,7 @@
           "ranks": [
             14
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -358,7 +419,7 @@
           "ranks": [
             14
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -369,7 +430,7 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -413,7 +474,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -429,6 +490,17 @@
           "time_info": "00时24分"
         },
         {
+          "title": "特朗普：以色列今后不再需要美国援助",
+          "url": "https://wallstreetcn.com/livenews/3219414",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        },
+        {
           "title": "苹果 Vision Pro 多个门店几个月卖不出一台，美国 99% 门店已无法到店取货，如何评价这一战略收缩？",
           "url": "https://www.zhihu.com/question/2116839731929665614",
           "source": "知乎",
@@ -438,6 +510,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时24分"
+        },
+        {
+          "title": "特朗普：以色列今后不再需要美国援助",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%BB%A5%E8%89%B2%E5%88%97%E4%BB%8A%E5%90%8E%E4%B8%8D%E5%86%8D%E9%9C%80%E8%A6%81%E7%BE%8E%E5%9B%BD%E6%8F%B4%E5%8A%A9",
+          "source": "百度热搜",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "美国国会议员们称，与马斯克相关的电站可能违法制度。（纽约时报）",
@@ -457,7 +540,7 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -490,9 +573,20 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
+        },
+        {
+          "title": "美国最大电网独立市场监督机构呼吁暂停新数据中心接入电网",
+          "url": "https://wallstreetcn.com/livenews/3219411",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "美国12月谘商会消费者预期指数 73.8，前值 83.6。",
@@ -504,6 +598,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时24分"
+        },
+        {
+          "title": "美加强半导体出口管制日本先被卡脖子",
+          "url": "https://www.toutiao.com/trending/7722094930218697266/",
+          "source": "今日头条",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "俄罗斯称其击中了乔尔诺莫尔斯克港的一艘货船。",
@@ -534,7 +639,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -548,6 +653,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时24分"
+        },
+        {
+          "title": "俄罗斯一地近零下60度被冻雾笼罩",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E5%9C%B0%E8%BF%91%E9%9B%B6%E4%B8%8B60%E5%BA%A6%E8%A2%AB%E5%86%BB%E9%9B%BE%E7%AC%BC%E7%BD%A9%23&t=31&band_rank=24&Refer=top",
+          "source": "微博",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "乌克兰总统泽连斯基：与美国总统特朗普通话。 确保圣诞节停火得以落实至关重要。 准备继续（与俄罗斯）交换战俘。",
@@ -567,7 +683,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -578,9 +694,20 @@
           "ranks": [
             27
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
+        },
+        {
+          "title": "日本央行发布10月政策会议纪要。 日本央行一位委员：条件允许时应再次加息。 日本央行一位委员：利率目前处于估测的中性利率区间内。",
+          "url": "https://wallstreetcn.com/livenews/3219403",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "据伊朗迈赫尔通讯社：伊朗副外长表示，伊朗与阿曼就霍尔木兹海峡新通行路线达成的协议，其落实取决于美国履行相关承诺。",
@@ -589,7 +716,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -600,7 +727,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -611,7 +738,7 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         }
