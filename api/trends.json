@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T00:10:43.855146+08:00",
-  "total_titles_processed": 314,
+  "generated_at": "2026-12-26T05:48:33.838678+08:00",
+  "total_titles_processed": 431,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 26,
+      "match_count": 38,
       "titles": [
         {
           "title": "美国想封杀中国光模块，又担心被反制",
@@ -15,8 +15,42 @@
             1
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时10分 ~ 05时48分]"
+        },
+        {
+          "title": "人民日报：美国的出口管制，中国的突破阶梯",
+          "url": "https://wallstreetcn.com/articles/3788877",
+          "source": "华尔街见闻",
+          "ranks": [
+            5,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时10分 ~ 05时48分]"
+        },
+        {
+          "title": "据悉美国借助巴基斯坦与塔利班建立秘密沟通渠道",
+          "url": "https://flash.jin10.com/detail/20261226051227344800",
+          "source": "金十数据",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时10分"
+          "time_info": "05时48分"
+        },
+        {
+          "title": "报道：美国借助巴基斯坦与塔利班建立秘密沟通渠道",
+          "url": "https://wallstreetcn.com/livenews/3221097",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时48分"
         },
         {
           "title": "中国AI公司宣布：拒绝向美国Anthropic及其关联方授权",
@@ -30,37 +64,85 @@
           "time_info": "00时10分"
         },
         {
-          "title": "人民日报：美国的出口管制，中国的突破阶梯",
-          "url": "https://wallstreetcn.com/articles/3788877",
+          "title": "商务部：美国出口管制立法如若实施，中方必将坚决反制",
+          "url": "https://wallstreetcn.com/articles/3788930",
           "source": "华尔街见闻",
           "ranks": [
+            10,
             5
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时10分"
+          "appearance_count": 2,
+          "time_info": "[00时10分 ~ 05时48分]"
         },
         {
           "title": "人民锐评：美国的出口管制，中国的突破阶梯",
           "url": "https://m.thepaper.cn/newsDetail_forward_34783709",
           "source": "澎湃新闻",
           "ranks": [
-            8
+            8,
+            12
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时10分"
+          "appearance_count": 2,
+          "time_info": "[00时10分 ~ 05时48分]"
         },
         {
           "title": "美国会通过芯片出口管制法案有何影响",
           "url": "https://www.toutiao.com/trending/7722914200573447722/",
           "source": "今日头条",
           "ranks": [
-            9
+            9,
+            30
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时10分 ~ 05时48分]"
+        },
+        {
+          "title": "马斯克再度警告日本人口危机，「日本可能成地球上首个自然消失国家」会应验吗？",
+          "url": "https://www.zhihu.com/question/2119736836428002788",
+          "source": "知乎",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时10分 ~ 05时48分]"
+        },
+        {
+          "title": "美国女子猪肾移植一年无透析创纪录",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%A5%B3%E5%AD%90%E7%8C%AA%E8%82%BE%E7%A7%BB%E6%A4%8D%E4%B8%80%E5%B9%B4%E6%97%A0%E9%80%8F%E6%9E%90%E5%88%9B%E7%BA%AA%E5%BD%95",
+          "source": "百度热搜",
+          "ranks": [
+            19,
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时10分 ~ 05时48分]"
+        },
+        {
+          "title": "芬兰称一俄罗斯军机涉嫌侵犯芬领空",
+          "url": "https://flash.jin10.com/detail/20261226045510393800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时10分"
+          "time_info": "05时48分"
+        },
+        {
+          "title": "芬兰国防部：周五，一架俄罗斯军用飞机涉嫌在芬兰湾上空侵犯芬兰领空。",
+          "url": "https://flash.jin10.com/detail/20261226043416508800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时48分"
         },
         {
           "title": "美国数据中心为何遭反对",
@@ -74,15 +156,37 @@
           "time_info": "00时10分"
         },
         {
-          "title": "商务部：美国出口管制立法如若实施，中方必将坚决反制",
-          "url": "https://wallstreetcn.com/articles/3788930",
-          "source": "华尔街见闻",
+          "title": "塞尔维亚总统大选热门候选人萨伊契奇：爆炸原因仍未知，现在指责俄罗斯为时过早。 爆炸原因仍不清楚，现在归咎俄罗斯为时过早。",
+          "url": "https://wallstreetcn.com/livenews/3221087",
+          "source": "华尔街见闻-快讯",
           "ranks": [
             10
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时10分"
+          "time_info": "05时48分"
+        },
+        {
+          "title": "据日经新闻：日本政府计划到2037财年通过公共和私人投资合计投入6000亿日元（约37.1亿美元），重启国内液化天然气（LNG）运输船建造，以加强能源供应安全。",
+          "url": "https://flash.jin10.com/detail/20261226040130200800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时48分"
+        },
+        {
+          "title": "塞尔维亚总统候选人表示爆炸事件不应急于归咎俄罗斯",
+          "url": "https://flash.jin10.com/detail/20261226033040582800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时48分"
         },
         {
           "title": "日本计划五年内投3700亿日元开发海底稀土，被质疑挖上来也没用",
@@ -140,15 +244,15 @@
           "time_info": "00时10分"
         },
         {
-          "title": "马斯克再度警告日本人口危机，「日本可能成地球上首个自然消失国家」会应验吗？",
-          "url": "https://www.zhihu.com/question/2119736836428002788",
-          "source": "知乎",
+          "title": "塞尔维亚总统热门候选人萨伊契奇：爆炸原因尚不清楚，现在指责俄罗斯为时尚早。",
+          "url": "https://flash.jin10.com/detail/20261226030707583800",
+          "source": "金十数据",
           "ranks": [
             17
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时10分"
+          "time_info": "05时48分"
         },
         {
           "title": "美国为何怕中国稀土反制",
@@ -184,15 +288,26 @@
           "time_info": "00时10分"
         },
         {
-          "title": "美国女子猪肾移植一年无透析创纪录",
-          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%A5%B3%E5%AD%90%E7%8C%AA%E8%82%BE%E7%A7%BB%E6%A4%8D%E4%B8%80%E5%B9%B4%E6%97%A0%E9%80%8F%E6%9E%90%E5%88%9B%E7%BA%AA%E5%BD%95",
-          "source": "百度热搜",
+          "title": "美国联邦众议员Ro Khanna：古巴对美国不构成威胁，不需要再打一场战争。",
+          "url": "https://wallstreetcn.com/livenews/3221079",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时48分"
+        },
+        {
+          "title": "中国为何还要向俄罗斯买加油机",
+          "url": "https://www.toutiao.com/trending/7723196439945285162/",
+          "source": "今日头条",
           "ranks": [
             19
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时10分"
+          "time_info": "05时48分"
         },
         {
           "title": "伊朗议长卡利巴夫：伊朗石油出口短期或受美国封锁影响，但预计不久后恢复正常",
@@ -228,6 +343,17 @@
           "time_info": "00时10分"
         },
         {
+          "title": "美国联邦众议员卡纳：古巴对美国不构成威胁，不需要再打一场战争。",
+          "url": "https://flash.jin10.com/detail/20261226015318457800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时48分"
+        },
+        {
           "title": "美国欧洲司令部：俄乌圣诞停火协议目前仍在维持",
           "url": "https://flash.jin10.com/detail/20261225222606073800",
           "source": "金十数据",
@@ -248,6 +374,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时10分"
+        },
+        {
+          "title": "民主党拿下美国得州全州职位后，富裕得州人将目光转向佛罗里达豪宅市场",
+          "url": "https://wallstreetcn.com/livenews/3221066",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时48分"
         },
         {
           "title": "美国住宅暖通空调出货暴涨18.1%暗藏假复苏陷阱，终端分销仅增3%且建商信心暴跌",
