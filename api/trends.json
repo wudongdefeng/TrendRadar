@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T06:37:53.113987+08:00",
-  "total_titles_processed": 424,
+  "generated_at": "2026-12-31T11:18:36.492001+08:00",
+  "total_titles_processed": 635,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 48,
+      "match_count": 65,
       "titles": [
         {
           "title": "史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”",
@@ -18,6 +18,28 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[00时43分 ~ 06时37分]"
+        },
+        {
+          "title": "31国发言仅一国完全支持美国",
+          "url": "https://www.toutiao.com/trending/7724346368914882594/",
+          "source": "今日头条",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
+        },
+        {
+          "title": "31国发言 仅一国完全支持美国",
+          "url": "https://www.baidu.com/s?wd=31%E5%9B%BD%E5%8F%91%E8%A8%80+%E4%BB%85%E4%B8%80%E5%9B%BD%E5%AE%8C%E5%85%A8%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9B%BD",
+          "source": "百度热搜",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         },
         {
           "title": "美国至12月30日4个月国债竞拍-投标倍数 3.15，前值2.96。",
@@ -37,7 +59,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         },
@@ -48,9 +70,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
+        },
+        {
+          "title": "特朗普称已就军事打击古巴致函美国会",
+          "url": "https://wallstreetcn.com/livenews/3223899",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         },
         {
           "title": "美国至12月30日4个月国债竞拍-得标利率配置百分比 35.81%，前值25.65%。",
@@ -92,7 +125,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         },
@@ -103,9 +136,79 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
+        },
+        {
+          "title": "美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？",
+          "url": "https://www.zhihu.com/question/2121588134894950310",
+          "source": "知乎",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
+        },
+        {
+          "title": "美国上调精炼铜进口关税，市场对政策变化准备不足",
+          "url": "https://flash.jin10.com/detail/20261231105948543800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
+        },
+        {
+          "title": "LME铜价上涨逾5%，之前美国宣布对精炼铜征收进口关税。",
+          "url": "https://wallstreetcn.com/livenews/3223893",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
+        },
+        {
+          "title": "岛内学者：特朗普强调“中国台湾”有三层目的",
+          "url": "https://news.ifeng.com/c/8zHWghyqgKJ",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时43分 ~ 11时18分]"
+        },
+        {
+          "title": "打击古巴后特朗普称“不道歉”：美国自卫不需要他人许可",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34813245",
+          "source": "澎湃新闻",
+          "ranks": [
+            13,
+            14,
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时43分 ~ 11时18分]"
+        },
+        {
+          "title": "国台办：一些“青鸟”网民已成台湾社会“毒瘤”",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34813342",
+          "source": "澎湃新闻",
+          "ranks": [
+            14,
+            15,
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时43分 ~ 11时18分]"
         },
         {
           "title": "国际观察丨美国“有限打击”古巴的考量与困境",
@@ -131,46 +234,11 @@
           "time_info": "[00时43分 ~ 06时37分]"
         },
         {
-          "title": "岛内学者：特朗普强调“中国台湾”有三层目的",
-          "url": "https://news.ifeng.com/c/8zHWghyqgKJ",
-          "source": "凤凰网",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时43分 ~ 06时37分]"
-        },
-        {
           "title": "看细节！台军机为何在美国相撞了？",
           "url": "https://news.ifeng.com/c/8zHjVV7VFql",
           "source": "凤凰网",
           "ranks": [
             11
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时43分 ~ 06时37分]"
-        },
-        {
-          "title": "打击古巴后特朗普称“不道歉”：美国自卫不需要他人许可",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34813245",
-          "source": "澎湃新闻",
-          "ranks": [
-            13,
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时43分 ~ 06时37分]"
-        },
-        {
-          "title": "国台办：一些“青鸟”网民已成台湾社会“毒瘤”",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34813342",
-          "source": "澎湃新闻",
-          "ranks": [
-            14,
-            15
           ],
           "is_new": false,
           "appearance_count": 3,
@@ -262,7 +330,7 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         },
@@ -273,9 +341,20 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
+        },
+        {
+          "title": "美国收紧AI算力出口，东南亚数据中心半价甩卖",
+          "url": "https://wallstreetcn.com/articles/3789208",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         },
         {
           "title": "据Axios：另一位美国官员表示，特朗普周一还就伊朗问题与其国家安全团队进行了会晤。“这与我们过去几个月里多次讨论过的问题如出一辙，特朗普总统正在权衡是否发动新的打击行动，以试图让伊朗方面重返谈判桌。他尚未做出决定。”",
@@ -284,9 +363,20 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
+        },
+        {
+          "title": "欧洲股市连涨九日 美国政府再次敦促企业加快向后量子密码迁移 | 环球市场",
+          "url": "https://www.cls.cn/detail/2577835",
+          "source": "财联社热门",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         },
         {
           "title": "美国加州州长纽森：我正在动员州政府的全部力量，以保护加州人应对本周可能历史性的风暴。我已指派超过12,000名人员在全州进行预部署，还有数千名州应急人员和急救人员随时准备根据需要出动。",
@@ -295,9 +385,31 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
+        },
+        {
+          "title": "LME铜价涨幅扩大至3%，此前美国宣布对进口铜征收关税。",
+          "url": "https://wallstreetcn.com/livenews/3223887",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
+        },
+        {
+          "title": "人民日报评论：在美国“最严禁令”面前，中国何以不慌张",
+          "url": "https://news.ifeng.com/c/8zIUsgdjWd8",
+          "source": "凤凰网",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         },
         {
           "title": "伊朗第一副总统阿雷夫：我们与美国和以色列的对抗才刚刚开始。 伊朗绝不好战，我们追求和平，但也必须为下一场战争做好充分准备。",
@@ -317,7 +429,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         },
@@ -333,6 +445,28 @@
           "time_info": "00时44分"
         },
         {
+          "title": "美国将从2027年1月1日起对精炼铜征收15%关税",
+          "url": "https://wallstreetcn.com/livenews/3223885",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
+        },
+        {
+          "title": "美国为什么突然袭击古巴？",
+          "url": "https://www.zhihu.com/question/2121171939406500672",
+          "source": "知乎",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
+        },
+        {
           "title": "美国能源信息署（EIA）：美国上周EIA原油库存增加496万桶，彭博用户预计增加1.3万桶、分析师预期减少19.020万桶，之前一周增加82.8万桶。 原油库存创2023年以来季节性新高。 美国石油产量四周均值创历史新高。 柴油库存创3月份以来最大增幅。 航空燃料库存创历史新高。",
           "url": "https://wallstreetcn.com/livenews/3223698",
           "source": "华尔街见闻-快讯",
@@ -342,6 +476,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时44分"
+        },
+        {
+          "title": "“美国对古巴发动战争 法国已投降”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E6%88%98%E4%BA%89+%E6%B3%95%E5%9B%BD%E5%B7%B2%E6%8A%95%E9%99%8D%E2%80%9D",
+          "source": "百度热搜",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         },
         {
           "title": "【今日重点关注的财经数据与事件：2026年12月31日 周四】 ① 02:00 美国至1月1日当周石油钻井总数 ② 03:00 美联储公布货币政策会议纪要 ③ 09:00 中国11月Swift人民币在全球支付中占比 ④ 09:30 中国12月官方制造业PMI ⑤ 15:00 商务部召开12月第4次例行新闻发布会 ⑥ 21:30 美国至12月26日当周初请失业金人数 ⑦ 23:30 美国至12月25日当周EIA天然气库存",
@@ -372,7 +517,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         },
@@ -383,7 +528,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         },
@@ -460,9 +605,20 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
+        },
+        {
+          "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
+          "url": "https://wallstreetcn.com/livenews/3223869",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         },
         {
           "title": "尽管EIA数据显示美国原油库存意外增加，但布伦特原油期货和WTI原油期货价格均变动不大。",
@@ -493,9 +649,20 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
+        },
+        {
+          "title": "曝鲁比奥是美国袭击古巴主要策划者",
+          "url": "https://www.toutiao.com/trending/7725283954168696335/",
+          "source": "今日头条",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         },
         {
           "title": "据Axios：两位美国官员表示，预计特朗普将于周三晚间与其国家安全团队就伊朗问题举行会议。副总统万斯、国务卿鲁比奥、国防部长赫格斯思、参谋长联席会议主席凯恩将军、中央情报局局长拉特克利夫以及其他官员预计将在海湖庄园出席此次会议。",
@@ -504,7 +671,7 @@
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         },
@@ -526,7 +693,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         },
@@ -537,9 +704,31 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
+        },
+        {
+          "title": "美国非农、CPI数据也能交易了！洲际交易所将推出宏观经济期货",
+          "url": "https://flash.jin10.com/detail/20261231104605151800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
+        },
+        {
+          "title": "台湾女生用AI成为中国烹饪大师了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B0%E6%B9%BE%E5%A5%B3%E7%94%9F%E7%94%A8AI%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%83%B9%E9%A5%AA%E5%A4%A7%E5%B8%88%E4%BA%86%23&t=31&band_rank=29&Refer=top",
+          "source": "微博",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时18分"
         }
       ]
     },
@@ -554,7 +743,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时37分"
         }
