@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T12:13:34.112693+08:00",
-  "total_titles_processed": 596,
+  "generated_at": "2027-01-02T19:53:30.675057+08:00",
+  "total_titles_processed": 834,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美国 大陆 日本 俄罗斯 台湾",
-      "match_count": 39,
+      "match_count": 60,
       "titles": [
         {
           "title": "特朗普：美国正在撤侨",
@@ -30,13 +30,35 @@
           "time_info": "[01时51分 ~ 07时03分]"
         },
         {
+          "title": "AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态",
+          "url": "https://www.cls.cn/detail/2579285",
+          "source": "财联社热门",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[12时13分 ~ 19时53分]"
+        },
+        {
+          "title": "美媒：重启打击后美国传话伊朗勿报复",
+          "url": "https://www.toutiao.com/trending/7726113115036716580/",
+          "source": "今日头条",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
           "title": "美国以色列再袭伊朗 为何是现在",
           "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8",
           "source": "百度热搜",
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
         },
@@ -69,9 +91,20 @@
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
+        },
+        {
+          "title": "新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停先进AI研发",
+          "url": "https://wallstreetcn.com/articles/3789388",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
         },
         {
           "title": "美国欧洲司令部发言人：尽管乌克兰和俄罗斯均报告接触线上有活动，但自停火开始以来未发生重大远程打击，这是一个值得注意的里程碑。",
@@ -85,13 +118,24 @@
           "time_info": "07时03分"
         },
         {
+          "title": "伊朗伊斯兰革命卫队：美国通过袭击伊朗多座石化设施和炼油厂，开启了针对石油炼化及石化基础设施的攻击。伊朗即将作出回应。",
+          "url": "https://wallstreetcn.com/livenews/3224913",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
           "title": "美国对伊朗发动大规模空袭",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28390293&amp;topic_name=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
           "source": "贴吧",
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
         },
@@ -107,26 +151,61 @@
           "time_info": "07时03分"
         },
         {
-          "title": "美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？",
-          "url": "https://www.zhihu.com/question/2122273599398614875",
-          "source": "知乎",
+          "title": "俄罗斯外交部表示，美国-以色列军方的升级行动正导致中东安全局势急剧恶化。",
+          "url": "https://flash.jin10.com/detail/20270102194923129800",
+          "source": "金十数据",
           "ranks": [
             3
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "12时13分"
+          "time_info": "19时53分"
         },
         {
-          "title": "AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态",
-          "url": "https://www.cls.cn/detail/2579285",
-          "source": "财联社热门",
+          "title": "伊朗伊斯兰革命卫队：美国通过袭击伊朗多座石化设施和炼油厂，开启了针对石油炼化及石化基础设施的攻击。伊朗即将作出回应。",
+          "url": "https://flash.jin10.com/detail/20270102194707542800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
+          "title": "美国驻伊拉克使馆遭袭击",
+          "url": "https://www.douyin.com/hot/2853941",
+          "source": "抖音",
           "ranks": [
             5
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "12时13分"
+          "time_info": "19时53分"
+        },
+        {
+          "title": "美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？",
+          "url": "https://www.zhihu.com/question/2122273599398614875",
+          "source": "知乎",
+          "ranks": [
+            3,
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[12时13分 ~ 19时53分]"
+        },
+        {
+          "title": "特朗普禁止中国汽车进入美国市场",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA",
+          "source": "贴吧",
+          "ranks": [
+            15,
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[01时51分 ~ 19时53分]"
         },
         {
           "title": "卢秀燕元旦讲话：未来只要台湾需要，我会准备好",
@@ -140,16 +219,15 @@
           "time_info": "[01时51分 ~ 12时13分]"
         },
         {
-          "title": "特朗普禁止中国汽车进入美国市场",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA",
-          "source": "贴吧",
+          "title": "科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发",
+          "url": "https://wallstreetcn.com/articles/3789381",
+          "source": "华尔街见闻",
           "ranks": [
-            15,
-            17
+            7
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时51分 ~ 12时13分]"
+          "appearance_count": 2,
+          "time_info": "[12时13分 ~ 19时53分]"
         },
         {
           "title": "美国称扣押数亿美元“关联伊朗”的加密货币资产",
@@ -161,6 +239,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[01时51分 ~ 07时03分]"
+        },
+        {
+          "title": "【早报】商务部发声！坚决反对美2026年网联汽车安全法案，将适时公布反制措施；美国白宫宣布对加拿大乘用车加征关税",
+          "url": "https://www.cls.cn/detail/2579315",
+          "source": "财联社热门",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[12时13分 ~ 19时53分]"
         },
         {
           "title": "日本东京一金店新年首日被抢",
@@ -186,15 +275,16 @@
           "time_info": "[01时51分 ~ 07时03分]"
         },
         {
-          "title": "科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发",
-          "url": "https://wallstreetcn.com/articles/3789381",
-          "source": "华尔街见闻",
+          "title": "美国对伊朗发动大规模空袭",
+          "url": "https://www.douyin.com/hot/2853009",
+          "source": "抖音",
           "ranks": [
-            7
+            17,
+            23
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "12时13分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[12时13分 ~ 19时53分]"
         },
         {
           "title": "美国对伊朗发动大规模空袭",
@@ -203,18 +293,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "12时13分"
-        },
-        {
-          "title": "【早报】商务部发声！坚决反对美2026年网联汽车安全法案，将适时公布反制措施；美国白宫宣布对加拿大乘用车加征关税",
-          "url": "https://www.cls.cn/detail/2579315",
-          "source": "财联社热门",
-          "ranks": [
-            8
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
         },
@@ -241,6 +320,83 @@
           "time_info": "07时03分"
         },
         {
+          "title": "知情人士：美国传话伊朗不要报复",
+          "url": "https://www.baidu.com/s?wd=%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB%EF%BC%9A%E7%BE%8E%E5%9B%BD%E4%BC%A0%E8%AF%9D%E4%BC%8A%E6%9C%97%E4%B8%8D%E8%A6%81%E6%8A%A5%E5%A4%8D",
+          "source": "百度热搜",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
+          "title": "美国四家情报机构负责人致信国会：古巴无人机能力增强，但项目现状难以评估",
+          "url": "https://wallstreetcn.com/articles/3789382",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
+          "title": "AI监管风向大变？美国候任众议长呼吁暂停前沿AI模型开发",
+          "url": "https://www.cls.cn/detail/2579393",
+          "source": "财联社热门",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
+          "title": "美国驻沙特大使馆遭无人机袭击",
+          "url": "https://wallstreetcn.com/livenews/3224905",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
+          "title": "2027台湾政坛预测：国民党、民众党到底合不合？",
+          "url": "https://news.ifeng.com/c/8zMU8sA6lmq",
+          "source": "凤凰网",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
+          "title": "伊朗外交部发言人：美国化学武器指控“荒谬”。",
+          "url": "https://wallstreetcn.com/livenews/3224903",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
+          "title": "美国众议员称将于 1 月 3 日提交针对特朗普的弹劾条款，特朗普被弹劾的可能性有多大？",
+          "url": "https://www.zhihu.com/question/2122613819860185641",
+          "source": "知乎",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
           "title": "据华尔街日报：美国正将进攻性军事装备部署到位，一旦美国总统特朗普下令，就可能对古巴发动第二轮打击。",
           "url": "https://flash.jin10.com/detail/20270102050231902800",
           "source": "金十数据",
@@ -250,6 +406,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时03分"
+        },
+        {
+          "title": "美国驻沙特大使馆遭袭",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E9%A9%BB%E6%B2%99%E7%89%B9%E5%A4%A7%E4%BD%BF%E9%A6%86%E9%81%AD%E8%A2%AD",
+          "source": "百度热搜",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
         },
         {
           "title": "美国解密涉古巴情报 无人机项目成为关注焦点",
@@ -274,13 +441,24 @@
           "time_info": "07时03分"
         },
         {
+          "title": "沙特阿拉伯国防部称，两架无人机袭击了美国驻利雅得大使馆。",
+          "url": "https://flash.jin10.com/detail/20270102193729876800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
           "title": "美国对伊朗发动大规模空袭",
           "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%23&t=31&band_rank=14&Refer=top",
           "source": "微博",
           "ranks": [
             14
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
         },
@@ -307,6 +485,28 @@
           "time_info": "01时51分"
         },
         {
+          "title": "美国中央司令部：美军正在消除伊朗伊斯兰革命卫队构成的威胁。",
+          "url": "https://flash.jin10.com/detail/20270102193533955800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
+          "title": "美使馆发安全警报，特朗普称美国正从古巴撤侨",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34834664",
+          "source": "澎湃新闻",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
+        },
+        {
           "title": "中国地震台网自动测定：01月02日04时49分在台湾宜兰县海域附近（北纬24.18度，东经122.54度）发生4.2级左右地震，最终结果以正式速报为准。",
           "url": "https://flash.jin10.com/detail/20270102045207399800",
           "source": "金十数据",
@@ -324,7 +524,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
         },
@@ -335,18 +535,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "12时13分"
-        },
-        {
-          "title": "美国对伊朗发动大规模空袭",
-          "url": "https://www.douyin.com/hot/2853009",
-          "source": "抖音",
-          "ranks": [
-            17
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
         },
@@ -360,6 +549,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时03分"
+        },
+        {
+          "title": "美国驻卡塔尔大使馆遭无人机袭击",
+          "url": "https://wallstreetcn.com/livenews/3224897",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
         },
         {
           "title": "据Axios：据一位听取了通话简报的消息人士透露，美国总统特朗普周四在与卡塔尔埃米尔通话时严厉抨击伊朗，并强调必须就伊朗的行为对其进行惩罚。",
@@ -379,9 +579,20 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
+        },
+        {
+          "title": "巴加埃：伊朗核威胁论不攻自破，美国又转而炒作化学武器问题",
+          "url": "https://flash.jin10.com/detail/20270102193153454800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
         },
         {
           "title": "伊朗最高国家安全委员会秘书：将对美国和以色列利益实施沉重打击",
@@ -390,9 +601,20 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
+        },
+        {
+          "title": "以色列总理：对伊朗的行动已进行12个小时，以色列国防军——尤其是空军和情报局——他们与美国伙伴共同取得了重大战略成果，未来几小时和几天内还会有更多消息。",
+          "url": "https://flash.jin10.com/detail/20270102193121583800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
         },
         {
           "title": "美国驻以色列大使馆：美国大使馆已指示所有美国政府雇员及其家属就地避难。",
@@ -401,9 +623,20 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
+        },
+        {
+          "title": "据伊朗国家电视台援引胡齐斯坦省副省长消息，伊朗阿巴丹（Abadan）炼油厂遭到美国和以色列袭击。",
+          "url": "https://wallstreetcn.com/livenews/3224889",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时53分"
         },
         {
           "title": "美国把欧洲车企也逼入绝境了吗",
@@ -434,7 +667,7 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "12时13分"
         }
